@@ -21,3 +21,16 @@ composer create-project --prefer-dist laravel/laravel MyWeb
      */
 
 ```
+
+# Khai báo class trong php
+
+```
+<?php
+
+namespace App\Http\Controllers;
+
+abstract class Controller
+{
+    //
+}
+```
