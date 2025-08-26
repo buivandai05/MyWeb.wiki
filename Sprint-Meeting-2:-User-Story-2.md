@@ -34,3 +34,20 @@ abstract class Controller
     //
 }
 ```
+# MVC
+
+```
+class DaiController extends Controller
+{
+    public function index(){
+
+        $name = 'dai..................';
+        echo $name;
+
+
+    return view('DaiView');
+    }
+    
+}
+
+```
