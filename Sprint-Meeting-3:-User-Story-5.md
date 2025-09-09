@@ -1,28 +1,28 @@
-### Product Blcklog:  
-## User Story 5:Route;  
-* Route là nơi định nghĩa "đường đi" khi người dùng gõ URL → Laravel sẽ biết phải gọi Controller nào, hoặc trả về View nào.  
-# Ví dụ:  
-* File định nghĩa: routes/web.php (cho web) hoặc routes/api.php (cho API).  
+# Product Backlog  
 
-* Khi bạn vào một đường link trên trình duyệt, request sẽ chạy qua Router trước.  
+## User Story 5: Route  
+🔹 Route là nơi định nghĩa "đường đi" khi người dùng gõ URL → Laravel sẽ biết phải gọi **Controller** nào, hoặc trả về **View** nào.  
 
-```Route::get('/hello', function () {
+**Ví dụ:**  
+- File định nghĩa: `routes/web.php` (cho web) hoặc `routes/api.php` (cho API).  
+- Khi bạn vào một đường link trên trình duyệt, request sẽ chạy qua **Router** trước.  
+
+```php
+Route::get('/hello', function () {
     return 'Xin chào Laravel!';
-}); ```
+});
 
+## User Story 6: Controller
 
-Nghĩa là: khi người dùng truy cập http://localhost:8000/hello, sẽ nhận được chữ “Xin chào Laravel!”.  
+🔹 Controller giống như "người quản lý logic". Nó nhận dữ liệu từ Router, xử lý, rồi quyết định trả về View hoặc dữ liệu JSON.
 
-## User Story 6:Controller;  
-* Controller giống như "người quản lý logic". Nó nhận dữ liệu từ Router, xử lý, rồi quyết định trả về View hay dữ liệu JSON.  
-# Ví dụ:  
-* Controllers thường nằm ở app/Http/Controllers/.  
+**Ví dụ:**
 
-* Dùng lệnh tạo Controller:  
-` php artisan make:controller UserController
+- Controllers thường nằm ở: app/Http/Controllers/
 
-```
-namespace App\Http\Controllers;
+- Dùng lệnh tạo Controller:  
+
+```namespace App\Http\Controllers;
 
 use App\Models\User;
 
@@ -34,16 +34,20 @@ class UserController extends Controller
         return view('user.profile', ['user' => $user]); 
     }
 }
-```
-Controller này nhận ID từ URL, tìm User trong database, rồi gửi dữ liệu đó cho View user.profile.  
-## User Story 7:View  
-* View là nơi hiển thị dữ liệu cho người dùng. Trong Laravel, View thường viết bằng Blade template  
-# Ví Dụ:  
-* Views được lưu ở: resources/views/.
+ 
+👉 Controller này nhận ID từ URL, tìm User trong database, rồi gửi dữ liệu đó cho View user.profile.
 
-* Blade hỗ trợ cú pháp ngắn gọn ({{ }}, @if, @foreach, ...)
+## User Story 7: View
 
-``` <!DOCTYPE html>
+🔹 View là nơi hiển thị dữ liệu cho người dùng. Trong Laravel, View thường viết bằng Blade template.
+
+**Ví dụ:**
+
+- Views được lưu ở: resources/views/
+
+- Blade hỗ trợ cú pháp ngắn gọn ({{ }}, @if, @foreach, …)
+
+```<!DOCTYPE html>
 <html>
 <head>
     <title>Thông tin người dùng</title>
@@ -52,5 +56,4 @@ Controller này nhận ID từ URL, tìm User trong database, rồi gửi dữ l
     <h1>Xin chào, {{ $user->name }}</h1>
     <p>Email: {{ $user->email }}</p>
 </body>
-</html> ```
-View này nhận biến $user từ Controller và hiển thị ra giao diện.
+</html>
