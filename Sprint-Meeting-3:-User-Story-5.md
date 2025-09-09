@@ -7,9 +7,9 @@
 - File định nghĩa: `routes/web.php` (cho web) hoặc `routes/api.php` (cho API).  
 - Khi bạn vào một đường link trên trình duyệt, request sẽ chạy qua **Router** trước.  
 
-` php
-Route::get('/hello', function () {
-    return 'Xin chào Laravel!';
+` php  
+Route::get('/hello', function () {  
+    return 'Xin chào Laravel!';  
 }); `
 
 ## User Story 6: Controller
@@ -22,7 +22,7 @@ Route::get('/hello', function () {
 
 - Dùng lệnh tạo Controller:  
 
-```namespace App\Http\Controllers;
+* php artisan make:Controller ProductController  
 
 use App\Models\User;
 
@@ -47,7 +47,7 @@ class UserController extends Controller
 
 - Blade hỗ trợ cú pháp ngắn gọn ({{ }}, @if, @foreach, …)
 
-```<!DOCTYPE html>
+`<!DOCTYPE html>
 <html>
 <head>
     <title>Thông tin người dùng</title>
@@ -56,4 +56,4 @@ class UserController extends Controller
     <h1>Xin chào, {{ $user->name }}</h1>
     <p>Email: {{ $user->email }}</p>
 </body>
-</html>``
+</html>`
