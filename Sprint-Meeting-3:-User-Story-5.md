@@ -7,10 +7,11 @@
 - File định nghĩa: `routes/web.php` (cho web) hoặc `routes/api.php` (cho API).  
 - Khi bạn vào một đường link trên trình duyệt, request sẽ chạy qua **Router** trước.  
 
-` php  
+``` php  
 Route::get('/hello', function () {  
     return 'Xin chào Laravel!';  
-}); `
+}); 
+```
 
 ## User Story 6: Controller
 
