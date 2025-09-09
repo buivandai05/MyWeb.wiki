@@ -43,8 +43,7 @@ Controller này nhận ID từ URL, tìm User trong database, rồi gửi dữ l
 
 * Blade hỗ trợ cú pháp ngắn gọn ({{ }}, @if, @foreach, ...)
 
-```
-<!DOCTYPE html>
+``` <!DOCTYPE html>
 <html>
 <head>
     <title>Thông tin người dùng</title>
@@ -53,6 +52,5 @@ Controller này nhận ID từ URL, tìm User trong database, rồi gửi dữ l
     <h1>Xin chào, {{ $user->name }}</h1>
     <p>Email: {{ $user->email }}</p>
 </body>
-</html>
-```
+</html> ```
 View này nhận biến $user từ Controller và hiển thị ra giao diện.
