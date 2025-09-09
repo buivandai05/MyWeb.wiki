@@ -24,8 +24,8 @@ Route::get('/hello', function () {
 - Dùng lệnh tạo Controller:  
 
 * php artisan make:Controller ProductController  
-`
-use App\Models\User;
+
+``` use App\Models\User;
 
 class UserController extends Controller
 {
@@ -35,7 +35,7 @@ class UserController extends Controller
         return view('user.profile', ['user' => $user]); 
     }
 }
-`
+```
 👉 Controller này nhận ID từ URL, tìm User trong database, rồi gửi dữ liệu đó cho View user.profile.
 
 ## User Story 7: View
