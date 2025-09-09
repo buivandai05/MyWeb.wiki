@@ -10,7 +10,7 @@
 ```php
 Route::get('/hello', function () {
     return 'Xin chào Laravel!';
-});``
+});```
 
 ## User Story 6: Controller
 
