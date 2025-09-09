@@ -48,7 +48,7 @@ class UserController extends Controller
 
 - Blade hỗ trợ cú pháp ngắn gọn ({{ }}, @if, @foreach, …)
 
-` <!DOCTYPE html>
+``` <!DOCTYPE html>
 <html>
 <head>
     <title>Thông tin người dùng</title>
@@ -57,4 +57,5 @@ class UserController extends Controller
     <h1>Xin chào, {{ $user->name }}</h1>
     <p>Email: {{ $user->email }}</p>
 </body>
-</html> `
+</html> 
+```
