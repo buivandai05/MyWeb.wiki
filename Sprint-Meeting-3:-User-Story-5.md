@@ -21,14 +21,18 @@
 
 * php artisan make:Controller ProductController  
 
-``` use App\Models\User;
+``` <?php
 
-class UserController extends Controller
+namespace App\Http\Controllers;
+
+use Illuminate\Http\Request;
+
+class ProductController extends Controller
 {
-    public function show($id)
-    {
-        $user = User::find($id); // Lấy dữ liệu từ DB
-        return view('user.profile', ['user' => $user]); 
+     public function index(){
+        $name = 'Product';
+        echo $name;
+    return view('Product View');
     }
 }
 ```
@@ -47,11 +51,11 @@ class UserController extends Controller
 ``` <!DOCTYPE html>
 <html>
 <head>
-    <title>Thông tin người dùng</title>
+    <title> Web tạo Web</title>
 </head>
 <body>
-    <h1>Xin chào, {{ $user->name }}</h1>
-    <p>Email: {{ $user->email }}</p>
+    <h1>Các bản Web demo</h1>
+    <p></p>
 </body>
 </html> 
 ```
