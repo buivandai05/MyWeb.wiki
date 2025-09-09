@@ -10,7 +10,7 @@
 ```php
 Route::get('/hello', function () {
     return 'Xin chào Laravel!';
-});
+});``
 
 ## User Story 6: Controller
 
@@ -56,4 +56,4 @@ class UserController extends Controller
     <h1>Xin chào, {{ $user->name }}</h1>
     <p>Email: {{ $user->email }}</p>
 </body>
-</html>
+</html>``
