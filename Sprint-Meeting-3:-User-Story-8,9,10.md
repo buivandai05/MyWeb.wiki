@@ -1,12 +1,12 @@
-# User Story 8: Database;   
-## Định nghĩa:  
+## User Story 8: Database;   
+### Định nghĩa:  
 * Trong Laravel, Database là nơi lưu trữ dữ liệu của ứng dụng. Laravel hỗ trợ nhiều hệ quản trị CSDL: MySQL, PostgreSQL, SQLite, SQL Server…  
 * Laravel cung cấp API đơn giản để kết nối, truy vấn dữ liệu thông qua Query Builder hoặc Eloquent ORM.  
-## Dùng để làm gì:
+### Dùng để làm gì:
 * Lưu thông tin người dùng, sản phẩm, bài viết…
 
 * Truy xuất, cập nhật, xóa dữ liệu một cách có tổ chức.
-### Ví Dụ: File cấu hình kết nối CSDL:`config/database.php`  
+#### Ví Dụ: File cấu hình kết nối CSDL:`config/database.php`  
 ```php
 DB_CONNECTION=mysql
 DB_HOST=127.0.0.1
@@ -16,20 +16,20 @@ DB_USERNAME=root
 DB_PASSWORD=
 
 ```  
-# User Story 9:Migration;  
-## Định nghĩa:  
+## User Story 9:Migration;  
+### Định nghĩa:  
 * Migration là “version control” cho cơ sở dữ liệu trong Laravel.
 
 * Nó cho phép định nghĩa cấu trúc bảng (schema) bằng code PHP thay vì viết SQL thủ công.  
-## Dùng để làm gì:   
+### Dùng để làm gì:   
 * Tạo, sửa đổi, xóa bảng hoặc cột dễ dàng.
 
 * Giúp đồng bộ database giữa nhiều môi trường (dev, test, production).  
-### Ví dụ: Tạo migration cho bảng `users`
+#### Ví dụ: Tạo migration cho bảng `users`
 
 `php artisan make:migration create_users_table` 
  
-### File migration `(database/migrations/..._create_users_table.php)`:  
+#### File migration `(database/migrations/..._create_users_table.php)`:  
 ```php
 public function up(): void {
     Schema::create('users', function (Blueprint $table) {
@@ -46,18 +46,18 @@ public function down(): void {
 ```  
 **! Cách chạy migration **:  
 `php artisan migrate `
-# User Story 10:Eloquent ORM;  
-## Định nghĩa:  
+## User Story 10:Eloquent ORM;  
+### Định nghĩa:  
 * Eloquent ORM là Object Relational Mapper của Laravel.
 
 * Nó cho phép làm việc với database bằng model (class PHP) thay vì query SQL thuần.  
-## Dùng để làm gì:  
+### Dùng để làm gì:  
  * Đại diện cho mỗi bảng là một Model.
 
 * Cung cấp cú pháp rõ ràng để thao tác CRUD (Create, Read, Update, Delete).
 
 * Hỗ trợ quan hệ (One-to-One, One-to-Many, Many-to-Many…).  
-### Ví dụ: Model `User` đại diện cho bảng `users`  
+#### Ví dụ: Model `User` đại diện cho bảng `users`  
  ```php
 use App\Models\User;
 
