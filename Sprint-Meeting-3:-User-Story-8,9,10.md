@@ -43,7 +43,38 @@ public function up(): void {
 public function down(): void {
     Schema::dropIfExists('users');
 }
-```
+```  
+**! Cách chạy migration **:  
+`php artisan migrate `
+# User Story 10:Eloquent ORM;  
+## Định nghĩa:  
+* Eloquent ORM là Object Relational Mapper của Laravel.
+
+* Nó cho phép làm việc với database bằng model (class PHP) thay vì query SQL thuần.  
+## Dùng để làm gì:  
+ * Đại diện cho mỗi bảng là một Model.
+
+* Cung cấp cú pháp rõ ràng để thao tác CRUD (Create, Read, Update, Delete).
+
+* Hỗ trợ quan hệ (One-to-One, One-to-Many, Many-to-Many…).  
+### Ví dụ: Model `User` đại diện cho bảng `users`  
+ ```php
+use App\Models\User;
+
+// Lấy tất cả user
+$users = User::all();
+
+// Tạo user mới
+$user = new User();
+$user->name = "Alice";
+$user->email = "alice@example.com";
+$user->save();
+
+// Tìm user theo id
+$user = User::find(1);
+```  
+
+
 
 
 
