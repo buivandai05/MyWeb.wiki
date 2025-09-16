@@ -15,7 +15,37 @@ DB_DATABASE=laravel_db
 DB_USERNAME=root
 DB_PASSWORD=
 
+```  
+# User Story 9:Migration;  
+## Định nghĩa:  
+* Migration là “version control” cho cơ sở dữ liệu trong Laravel.
+
+* Nó cho phép định nghĩa cấu trúc bảng (schema) bằng code PHP thay vì viết SQL thủ công.  
+## Dùng để làm gì:   
+* Tạo, sửa đổi, xóa bảng hoặc cột dễ dàng.
+
+* Giúp đồng bộ database giữa nhiều môi trường (dev, test, production).  
+### Ví dụ: Tạo migration cho bảng `users`
+
+`php artisan make:migration create_users_table` 
+ 
+### File migration `(database/migrations/..._create_users_table.php)`:  
+```php
+public function up(): void {
+    Schema::create('users', function (Blueprint $table) {
+        $table->id();
+        $table->string('name');
+        $table->string('email')->unique();
+        $table->timestamps();
+    });
+}
+
+public function down(): void {
+    Schema::dropIfExists('users');
+}
 ```
+
+
 
  
 
