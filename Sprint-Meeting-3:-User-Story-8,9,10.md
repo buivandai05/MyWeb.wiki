@@ -7,14 +7,14 @@
 
 * Truy xuất, cập nhật, xóa dữ liệu một cách có tổ chức.
 ### Ví Dụ: File cấu hình kết nối CSDL:`config/database.php`  
- php```
-// .env
+```php
 DB_CONNECTION=mysql
 DB_HOST=127.0.0.1
 DB_PORT=3306
 DB_DATABASE=laravel_db
 DB_USERNAME=root
 DB_PASSWORD=
+
 ```
 
  
