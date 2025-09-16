@@ -15,7 +15,14 @@ DB_DATABASE=laravel_db
 DB_USERNAME=root
 DB_PASSWORD=
 
-```  
+```
+### Model
+* Model trong Laravel là lớp (class) đại diện cho một bảng trong database.  
+
+* Nó cho phép bạn thao tác dữ liệu (CRUD: Create, Read, Update, Delete) bằng Eloquent ORM thay vì viết SQL trực tiếp.
+<img width="786" height="221" alt="image" src="https://github.com/user-attachments/assets/873f5c26-ed6d-495d-8f13-d28edfd27443" />
+
+  
 ## User Story 9:Migration;  
 ### Định nghĩa:  
 * Migration là “version control” cho cơ sở dữ liệu trong Laravel.
