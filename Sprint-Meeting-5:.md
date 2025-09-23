@@ -12,7 +12,7 @@
 
 * Ghi log request, đếm số lần truy cập.
 
-** Ví dụ **:
+** Ví dụ:
 * Trong `app/Http/Middleware/Authenticate.php:`
 
 ```php
@@ -28,7 +28,7 @@ public function handle($request, Closure $next)
 
 👉 Middleware này sẽ kiểm tra user có đăng nhập không. Nếu chưa thì chuyển hướng sang trang login.
 
-📌 Authentication
+📌 ## Authentication
 
 ### Định nghĩa:
 * Authentication (xác thực) là quá trình xác minh danh tính người dùng (ví dụ: username + password). Laravel cung cấp sẵn hệ thống Auth để đăng nhập, đăng xuất, quản lý user.
@@ -50,7 +50,7 @@ Route::get('/dashboard', function () {
 
 👉 Chỉ user đã login mới vào được /dashboard.
 
-📌 Blade Template
+📌##  Blade Template
 
 ### Định nghĩa:
 * Blade là template engine (bộ công cụ tạo giao diện) tích hợp sẵn trong Laravel. Nó cho phép viết HTML kèm PHP dễ dàng và gọn gàng hơn.
