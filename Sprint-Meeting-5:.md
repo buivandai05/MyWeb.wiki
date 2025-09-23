@@ -12,7 +12,7 @@
 
 * Ghi log request, đếm số lần truy cập.
 
-** Ví dụ:
+### Ví dụ:
 * Trong `app/Http/Middleware/Authenticate.php:`
 
 ```php
